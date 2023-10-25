@@ -28,10 +28,11 @@
 - Material Design의 Exposed dropdown menu확인하여 구현
 (공식문서 링크 : https://m2.material.io/components/menus#exposed-dropdown-menu)
 - 배경색상은 해당 components에서 수정할 수 있는 Attribute가 없어 fragment에서 구현
-`    binding.tvSelectedSort.setDropDownBackgroundDrawable(`
-        `ColorDrawable(ContextCompat.getColor(requireContext(),R.color.white))`
-    `)`
-
+    
+적용 코드 : 
+    binding.tvSelectedSort.setDropDownBackgroundDrawable
+        ColorDrawable(ContextCompat.getColor(requireContext(),R.color.white))
+    )
 
 
 **기타 특이사항 및 메모**
