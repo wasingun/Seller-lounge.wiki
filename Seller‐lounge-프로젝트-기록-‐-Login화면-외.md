@@ -39,6 +39,6 @@
         ColorDrawable(ContextCompat.getColor(requireContext(),R.color.white))
     )
 
-### 기타 특이사항 및 메모
 
+# 기타 특이사항 및 메모
 - 화면 구현에 필요한 paging3 및 MpAndroidChart 학습 필요
