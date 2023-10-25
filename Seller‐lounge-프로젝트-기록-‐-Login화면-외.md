@@ -28,6 +28,7 @@
 
 ### 2. 드롭다운 구현
 내용 : 처음 구현해보는 드롭다운 컴포넌트 구현에 대한 컴포넌트 확인 및 드롭박스의 배경색상 변경
+
 해결방법 : 
 - Material Design의 Exposed dropdown menu확인하여 구현
 (공식문서 링크 : https://m2.material.io/components/menus#exposed-dropdown-menu)
