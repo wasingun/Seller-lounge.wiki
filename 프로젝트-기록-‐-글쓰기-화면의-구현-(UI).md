@@ -12,7 +12,7 @@
 
 ![image](https://github.com/wasingun/Seller-lounge/assets/121553658/09113456-e01b-48d7-992d-ec6c69427b41)
 
-
+***
 
 # 특이사항 및 문제 해결
 
