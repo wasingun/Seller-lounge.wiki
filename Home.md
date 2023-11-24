@@ -9,3 +9,5 @@
 [4. 글쓰기 화면 구현(UI)](https://github.com/wasingun/Seller-lounge/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%EB%A1%9D-%E2%80%90-%EA%B8%80%EC%93%B0%EA%B8%B0-%ED%99%94%EB%A9%B4%EC%9D%98-%EA%B5%AC%ED%98%84-(UI))
 
 [5. 글쓰기 화면 구현(데이터 전송)](https://github.com/wasingun/Seller-lounge/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%EB%A1%9D-%E2%80%90-%EA%B8%80%EC%93%B0%EA%B8%B0-%ED%99%94%EB%A9%B4(%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A0%84%EC%86%A1))
+
+[6. 홈 화면 구현](https://github.com/wasingun/Seller-lounge/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%EB%A1%9D-%E2%80%90-%ED%99%88-%ED%99%94%EB%A9%B4-%EA%B5%AC%ED%98%84)
