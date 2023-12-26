@@ -19,3 +19,14 @@
 [9. Notification 및 게시물 수정, 추가 구현](https://github.com/wasingun/Seller-lounge/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%EB%A1%9D-%E2%80%90-Notification-%EB%B0%8F-%EA%B2%8C%EC%8B%9C%EB%AC%BC-%EC%88%98%EC%A0%95,-%EC%B6%94%EA%B0%80-%EA%B5%AC%ED%98%84)
 
 [10. 난독화 및 앱 출시](https://github.com/wasingun/Seller-lounge/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%EB%A1%9D-%E2%80%90-%EB%82%9C%EB%8F%85%ED%99%94-%EB%B0%8F-%EC%95%B1-%EC%B6%9C%EC%8B%9C)
+
+# 관련 문서
+
+[1. 앱 초기 기획서](https://docs.google.com/presentation/d/1vdosyiObbAbiz2gkTeziBOVghhKqtG5V-A3ngxRpung/edit?usp=sharing)
+
+[2. Project](https://github.com/wasingun/Seller-lounge)
+
+[3. Figma design](https://www.figma.com/file/dNZodPvK5vPfI5lZsk86GC/Seller-lounge?type=design&node-id=0-1&mode=design)
+
+[4. 프로젝트 작업 계획 및 Ground rule, 버그 리포트](https://docs.google.com/spreadsheets/d/1yRPlcND7PRcaASqhWuAiidxJbTP4_4i6zC5dgw1ddso/edit#gid=0)
+
