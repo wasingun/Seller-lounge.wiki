@@ -15,3 +15,5 @@
 [7. 쇼핑 검색화면 구현](https://github.com/wasingun/Seller-lounge/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%EB%A1%9D-%E2%80%90-%EC%87%BC%ED%95%91-%EA%B2%80%EC%83%89%ED%99%94%EB%A9%B4-%EA%B5%AC%ED%98%84)
 
 [8. QA 피드백 및 개선](https://github.com/wasingun/Seller-lounge/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%EB%A1%9D-%E2%80%90-QA-%ED%94%BC%EB%93%9C%EB%B0%B1-%EB%B0%8F-%EA%B0%9C%EC%84%A0)
+
+[9. Notification 및 게시물 수정, 추가 구현](https://github.com/wasingun/Seller-lounge/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%EB%A1%9D-%E2%80%90-Notification-%EB%B0%8F-%EA%B2%8C%EC%8B%9C%EB%AC%BC-%EC%88%98%EC%A0%95,-%EC%B6%94%EA%B0%80-%EA%B5%AC%ED%98%84)
