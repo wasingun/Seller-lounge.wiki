@@ -1,3 +1,6 @@
+<h1 align="center">
+<img src="https://github.com/wasingun/Seller-lounge/assets/121553658/316f73ba-b07f-4f5b-9c26-af622f9b5e43" width="500px"> </h1>
+
 # Seller-lounge 작업 일지 및 특이사항
 
 [1. 로그인 화면 구현](https://github.com/wasingun/Seller-lounge/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%EB%A1%9D-%E2%80%90-Login%ED%99%94%EB%A9%B4-%EC%99%B8)
